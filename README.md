@@ -38,6 +38,7 @@ A curated directory of property-management and proptech software for landlords, 
 - [Rent Manager](https://www.rentmanager.com/) - Property management software for residential and commercial portfolios. It offers accounting, operations, and owner portal features. Pricing is paid. ([Read more](/details/rent-manager.md)) `Paid` `API`
 - [Rentec Direct](https://www.rentecdirect.com/) - Property management and accounting software for landlords. It includes tenant screening and online payments. It is a paid service. ([Read more](/details/rentec-direct.md)) `Paid`
 - [ResMan](https://www.resman.com/) - Cloud-based property management for multifamily housing. It includes leasing, accounting, and resident experience tools. Pricing is paid. ([Read more](/details/resman.md)) `Paid`
+- [NestPlot](https://nestplot.com) - Operator software for property management, self-storage, parking and RV/boat — tenants pay you directly through your own Stripe (0% platform fee).
 
 ## Short-Term & Vacation Rentals
 
